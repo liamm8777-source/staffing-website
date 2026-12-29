@@ -1,0 +1,19 @@
+# Environment variables and secrets
+.env
+.env.*
+
+# Dependencies
+/vendor/
+
+# IDE settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Private project instructions
+MASTER_PROMPT.md
